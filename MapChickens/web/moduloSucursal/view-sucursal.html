@@ -1,0 +1,37 @@
+<!--
+view-sucursal.html
+-->
+<div class="pantallaDoble">
+
+    <!-- IZQUIERDA -->
+    <section class="panel">
+        <h2>Nueva sucursal</h2>
+
+        <div class="formulario">
+
+            <input type="text" placeholder="ID Sucursal" id="idSucursal">
+            <input type="text" placeholder="Domicilio" id="domicilio">
+            <input type="text" placeholder="Plaza" id="plaza">
+            <input type="text" placeholder="Latitud" id="latitud">
+            <input type="text" placeholder="Longitud" id="longitud">
+
+            <div class="botonera">
+                <button class="btnNuevo">Nuevo</button>
+                <button class="btnGuardar">Guardar</button>
+                <button class="btnActualizar">Actualizar</button>
+                <button class="btnEliminar">Eliminar</button>
+                <button class="btnLimpiar">Limpiar</button>
+                <button onclick="controladorGeneral.cargarSucursales()">
+                    Cargar sucursales
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DERECHA -->
+    <section class="panelMapa">
+        <div id="map"></div>
+    </section>
+
+</div>
